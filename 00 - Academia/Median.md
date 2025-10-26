@@ -1,0 +1,1 @@
+The median is the data point below which $50\%$ of the values in the dataset fall.

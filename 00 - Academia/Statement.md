@@ -1,0 +1,1 @@
+A sentence that can be classified as true or false.

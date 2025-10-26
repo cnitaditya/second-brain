@@ -1,0 +1,17 @@
+{
+  "cssTheme": "Minimal",
+  "accentColor": "",
+  "theme": "obsidian",
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "baseFontSizeAction": false,
+  "enabledCssSnippets": [
+    "internal-link-style",
+    "math-environments",
+    "Custom Callouts",
+    "extended-colorschemes",
+    "Callout Customisations"
+  ],
+  "baseFontSize": 16,
+  "monospaceFontFamily": "JetBrains Mono"
+}

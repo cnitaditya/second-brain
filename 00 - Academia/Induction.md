@@ -1,0 +1,1 @@
+> ***Theorem:*** Let $n\in \mathbb{N}$ and let $P(n)$ be a statement. If $\exists k_{0}\in \mathbb{N}$ such that $P(k_{0})$ is true and $\forall k\in \mathbb{N}$, we have $P(k)\implies P(k+1)$

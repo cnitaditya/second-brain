@@ -1,0 +1,1 @@
+> ***Theorem:*** For $a \in \mathbb Z$, $n\in \mathbb N$ there exists a *unique* pair $(q,r)$ where $q,r\in \mathbb Z$ such that $a=nq+r$ and $0\leq r<n$.

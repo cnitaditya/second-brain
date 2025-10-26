@@ -1,0 +1,1 @@
+Double integrals can be thought of as summing up the contributions of all infinitesimally small area elements $dA$. There are many [[Applications of Double Integrals]], so being able to set up integrals is one of the most important skills in science and engineering!

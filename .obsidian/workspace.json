@@ -1,0 +1,193 @@
+{
+  "main": {
+    "id": "8124f6e59e3e635e",
+    "type": "split",
+    "children": [
+      {
+        "id": "96a87b59625101f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9918be04c234ce3d",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "24cb28ddb3b5ec42",
+    "type": "split",
+    "children": [
+      {
+        "id": "00dd43f6387eee19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9b451ece80902ec",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a89505127a802bf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "291f80bc8fcc50bf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "1dd265a91155cd99",
+    "type": "split",
+    "children": [
+      {
+        "id": "328a962cea2cb027",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad8be9081708655b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MATH 220 - HW 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from MATH 220 - HW 1"
+            }
+          },
+          {
+            "id": "fb2e8f903dc3fa2d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b2b3d45d79e38dd5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Vector Fields.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Vector Fields"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "switcher:Open quick switcher": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "d9b451ece80902ec",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "00 - Academia/Gradient.md",
+    "Untitled.base",
+    "2025-10-25.md",
+    "Math Tricks.md",
+    "Series.md",
+    "Binomial Theorem.md",
+    "00 - Academia/Real Analysis.md",
+    "Countable.md",
+    "2025-10-23.md",
+    "Uncountable.md",
+    "Cardinal Numbers.md",
+    "Pasted image 20250821122215.png",
+    "p309_25rms_noise_signal.png",
+    "p309_50rms_noise_signal.png",
+    "p309_clapping_waveform.png",
+    "Principles of Mathematical Analysis, 2nd ed., by Walter Rudin.md",
+    "Baby Rudin; Exercise 1.md",
+    "Projection Operator.md",
+    "Range.md",
+    "Python.md",
+    "The Courage To Be Disliked.md",
+    "The Real Field.md",
+    "Topological Spaces.md",
+    "Upper and Lower Limits.md",
+    "Cauchy Sequences.md",
+    "Fields.md",
+    "Ordered Fields.md",
+    "Expansion of Vectors in an Orthonormal Basis.md",
+    "Force.md",
+    "Free Particle.md",
+    "IMG_3332.jpg",
+    "IMG_3333.jpg",
+    "Pasted image 20250904135032.png",
+    "Pasted image 20250904135809.png",
+    "Pasted image 20250909170413.png",
+    "Pasted image 20250909170720.png",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "00 - Academia/Thermal Physics.zip",
+    "videoframe_3431.png.crdownload",
+    "00 - Academia/Quantum Mechanics",
+    "00 - Academia/Probability",
+    "00 - Academia/Modern Physics",
+    "00 - Academia/Complex Analysis/Classical Mechanics",
+    "00 - Academia/Combinatorics"
+  ]
+}

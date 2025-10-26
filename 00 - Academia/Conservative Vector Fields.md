@@ -1,0 +1,3 @@
+- If the $\text{curl} \, \vec F=0$ and the domain is [[Simply Connected]] $\implies \vec F = \vec \nabla f$
+- $\vec F = \vec \nabla f  \implies \text{curl} \, \vec F=0$
+- $\vec F = \vec \nabla f \iff \oint _{C} \vec F \cdot d\vec r=0$

@@ -1,0 +1,1 @@
+> ***Definition:*** Let $a,b\in \mathbb Z$ and $b \neq 0$. $b \mid a$ if $\exists k\in \mathbb Z\ni a=kb$.

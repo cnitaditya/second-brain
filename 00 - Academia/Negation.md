@@ -1,0 +1,1 @@
+The logical opposite of a statement. If the negation of a statement is true, then the statement itself is false!

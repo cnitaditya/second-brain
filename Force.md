@@ -1,0 +1,3 @@
+For now we will maintain the informal notion of force as a push or pull as this is a surprisingly good starting point. If we accept that we know how to identify forces, it remains to decide a unit and measurement method. 
+
+The standard unit of force is the *newton* (abbreviated $\mathrm{N}$) defined as the magnitude of any single force that accelerates $1\,\mathrm{kg}$ with an acceleration of $1 \,\mathrm{m/s^2}$. Using our definition, we can use a calibrated spring balance to compare any unknown force to our $1\,\mathrm{N}$. 

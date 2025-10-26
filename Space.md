@@ -1,0 +1,1 @@
+Each point $P$ of the three-dimensional space in which we live can be described by a position vector $\mathbf{r}$ which specifies the distance and direction of $P$ from a chosen origin $O$.

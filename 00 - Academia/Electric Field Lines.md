@@ -1,0 +1,3 @@
+A nice visualisation of an electric field. The arrow heads depict the direction of the electric field and the density of them depicts the strength. Field lines begin on positive charges and end on negative charges; additionally, they **never cross** because that means the electric field would have two directions.
+
+> *Note:* Although not necessary, it is useful to be consistent: If $q$ gets $8$ lines then $2q$ gets $16$ lines.

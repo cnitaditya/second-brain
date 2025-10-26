@@ -1,0 +1,1 @@
+The 3D analogue of level curves for $f(x, y, z)$, where $f(x, y, z) = k$. These surfaces represent constant function values in 3D space.

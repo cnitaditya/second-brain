@@ -1,0 +1,3 @@
+When we define a _continuous_ [[Random Variable]] $X$, we again translate outcomes into numbers, but this time, the variable can take *infinitely many values* over an interval. Since the probability of any single exact value is zero, we need a way to describe *how probability is spread* across intervals.
+
+The _probability density function_ (_PDF_) tells us how densely probability is distributed along the real line. It allows us to compute the probability that the random variable falls within an interval by integrating the density over that interval.

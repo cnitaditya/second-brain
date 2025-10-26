@@ -1,0 +1,1 @@
+A **triangular matrix** is a special kind of square matrix. A square matrix is called **lower triangular** if all the entries _above_ the *main diagonal* are zero. Similarly, a square matrix is called **upper triangular** if all the entries _below_ the main diagonal are zero.

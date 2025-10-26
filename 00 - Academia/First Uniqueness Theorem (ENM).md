@@ -1,0 +1,3 @@
+> The solution to Laplace's equation in some volume $\mathcal V$ is uniquely determined if $V$ is specified on the boundary surface $\mathcal S$
+
+***Proof.*** Suppose there were *two* solutions to [[Laplace's Equation (ENM)]], namely $\nabla^2V_{1}=0$ and $\nabla^2V_{2}=0$. I want to show that $V_{1}=V_{2}$, thus, I study the difference. Let $V_{3}$ denote the difference, namely, $V_{3}=V_{1}-V_{2}$. Consequently, $\nabla^2V_{3}=\nabla^2V_{1}+\nabla^2V_{2}=0$ and $V_{3}$ takes value zero on all boundaries because $V_{1}$ and $V_{2}$ are equal there. Also since Laplace's equation tolerates no local maxima or minima, $V_{3}$ is zero everywhere. Therefore, $V_{1}=V_{2}$.

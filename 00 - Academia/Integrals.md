@@ -1,0 +1,2 @@
+Integration can be thought of as a Riemann's Sum:
+$$\int_{x=a}^{b}f(x)\,dx=\lim_{N\to\infty}\,\sum_{i=1}^{N}f(x_i)\,\Delta x$$As $N$ gets larger, $\Delta x$ gets small and the sum gets closer to the area under the graph. Area is an *interpretation* of the integral not necessarily the end goal. Instead, we should think of it as summing up tiny bits over an interval. This same idea holds for [[Double Integrals]] and [[Triple Integrals]] too!

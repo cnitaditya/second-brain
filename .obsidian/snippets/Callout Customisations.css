@@ -1,0 +1,4 @@
+/* Hide callout icons in Minimal theme */
+.callout-icon {
+  display: none !important;
+}

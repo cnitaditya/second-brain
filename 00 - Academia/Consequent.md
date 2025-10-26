@@ -1,0 +1,1 @@
+The consequence $q$ in the [[Implication]].

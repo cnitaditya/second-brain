@@ -1,0 +1,2 @@
+A function $f(t)$ is of exponential order if as $t$ goes infinity: $|f(t)|<Me^{ct}$. Where $M$ and $c$ are constants. We can check this inequality by computing:
+$$\lim_{t\to\infty}{\frac{f(t)}{e^{ct}}}$$

@@ -1,0 +1,3 @@
+Closely intertwined with [[Eigenvectors & Eigenvalues]], the **eigenspace** is defined as the span of the linearly independent eigenvectors associated with an eigenvalue. The eigenspace (sometimes called the *kernel*) is always a subspace of $\mathbb R^n$ (the dimension the vectors live in). 
+ 
+> *Note:* An eigenvalue can have *multiple* linearly independent eigenvectors associated to it. Because it can have a [[Algebraic Multiplicity]] greater than 1 (in the characteristic equation).

@@ -1,0 +1,4 @@
+$$
+u_{x}+yu_{y}=0
+$$
+***Geometric Solution.*** The *PDE* asserts that the directional derivative in the direction of the vector $\langle1,y\rangle$ is zero. In other words, $u(x,y)$ does not change in the direction of $\langle{1},y\rangle$. So our problem is reduced to finding the curves whose tangent vectors have slopes are $\langle 1,y\rangle$. Namely, $\frac{dy}{dx}=\frac{y}{1}$, which is an *ODE* that has the general solution of the form $y=Ce^x$. These are called the *characteristic curves* of the *PDE*. Thus, the general solution is $u(x,y)=f(e^{-x}y)$, where $f$ is an arbitrary function of a single variable.

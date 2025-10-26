@@ -1,0 +1,1 @@
+Since a holomorphic function's value is determined by the average around it ([[Mean Value Property]]), *the function can't have a local maximum or local minimum*. This property is known as the *maximum modulus principle*! Another way to state this: a non constant holomorphic function always attains its maximum on the boundary!

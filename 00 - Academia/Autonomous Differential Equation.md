@@ -1,0 +1,1 @@
+*Autonomous Differential Equations* are those do not explicitly depend on an independent variable.

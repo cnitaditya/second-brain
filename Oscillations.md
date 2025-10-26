@@ -1,0 +1,1 @@
+Almost any system that is displaced from a position of stable equilibrium exhibits oscillations. When the displacement is *small*, the oscillations are almost always *simple harmonic* ones.

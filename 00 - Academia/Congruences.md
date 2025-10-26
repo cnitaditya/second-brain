@@ -1,0 +1,1 @@
+> ***Definition:*** Let $a,b \in \mathbb Z$, $b\not = 0$, and $n \in \mathbb N$, $a \equiv b \text{ (mod n)}$ if $\frac{a-b}{n}\in \mathbb Z$.

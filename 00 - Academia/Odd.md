@@ -1,0 +1,1 @@
+> ***Definition:*** $a\in \mathbb Z$ is *odd* if $\exists k \in \mathbb Z \ni a=2k$.

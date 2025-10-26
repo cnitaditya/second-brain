@@ -1,0 +1,3 @@
+There are some situations in which you can pour heat into the system, yet the temperature of the object does not change, in such cases the [[Heat Capacity]] is then infinite. This normally occurs during *phase transformations*, such as melting ice or boiling water.
+$$\boxed{l\equiv \frac{L}{m}=\frac{Q}{m}}$$
+The amount of heat required to melt or boil the substance completely is called the *latent heat*, denoted $L$. Divided by the mass of the substance we obtain the *specific latent heat*, which is denoted by $l$.

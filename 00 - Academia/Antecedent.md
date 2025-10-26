@@ -1,0 +1,1 @@
+The if-statement $p$ in the [[Implication]].

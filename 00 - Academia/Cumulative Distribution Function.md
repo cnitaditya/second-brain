@@ -1,0 +1,3 @@
+Whether a [[Random Variable]] is *discrete* or *continuous*, we often want to know the probability that it takes a value *less than or equal to* some number.
+
+The _cumulative distribution function_ (_CDF_) gives us exactly this: for each real number $x$, the *CDF* of a random variable $X$ tells us the probability that $X\leq x$. It captures the *accumulated probability* up to that point and provides a complete description of the distribution.

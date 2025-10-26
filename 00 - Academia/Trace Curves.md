@@ -1,0 +1,1 @@
+Intersections of a surface $z = f(x, y)$ with vertical planes like $x = c$ or $y = c$, providing 2D cross-sections of the surface.

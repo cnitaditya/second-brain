@@ -1,0 +1,1 @@
+A function $f(t)$ is *piecewise continuous* if the function can be broken down into finite sub intervals where the function is continuous and the only potential discontinuities occur at the boundaries between these subintervals.

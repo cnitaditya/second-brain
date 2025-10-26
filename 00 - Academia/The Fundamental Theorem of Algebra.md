@@ -1,0 +1,1 @@
+> ***Theorem:*** An $n^{th}$ degree polynomial has exactly $n$ zeros.

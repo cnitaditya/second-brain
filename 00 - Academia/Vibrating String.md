@@ -1,0 +1,3 @@
+Consider a flexible string or thread of length $l$ and uniform density $\rho$ which undergoes relatively small transverse vibrations. Assume that it remains in a plane. Let $u(x,t)$ denote its displacement from equilibrium at time $t$ and position $x$. Because the string is perfectly flexible, the tension force is directed tangentially across the string.
+
+Let $T(x,t)$ be the magnitude of tension at a particular time $t$. Newton's law between any two points $x=x_{0}$ and $x=x_{1}$ asserts that 
